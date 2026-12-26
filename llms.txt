@@ -1,0 +1,14 @@
+# JHV Technologies
+
+> AI data annotation (image, video, LiDAR/3D, audio, text), website and app development, SEO, UI/UX design and AI automation.
+
+Contact: jhvtechnologies@gmail.com, +91 9580855012, +91 9196020567
+Google location and reviews: https://share.google/llCIulHBxOeP2yr7k
+
+## Pages
+- [Home](https://www.jhvtechnologies.com/): overview and frequently asked questions
+- [Services](https://www.jhvtechnologies.com/services.html): annotation and digital services
+- [Process](https://www.jhvtechnologies.com/process.html): scoping, guidelines, pilot and delivery
+- [Quality](https://www.jhvtechnologies.com/quality.html): review and quality checks
+- [About](https://www.jhvtechnologies.com/about.html): about the company
+- [Contact](https://www.jhvtechnologies.com/contact.html): enquiries and quotes

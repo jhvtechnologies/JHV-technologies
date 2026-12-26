@@ -1,0 +1,1908 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ==============================
+         BASIC SEO & META INFORMATION
+    =============================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Data Annotation Services | JHV Technologies</title>
+
+    <meta
+        name="robots"
+        content="index, follow, max-image-preview:large"
+    >
+
+    <meta
+        name="googlebot"
+        content="index, follow"
+    >
+
+    <meta name="theme-color" content="#f4f6fb">
+
+
+    <!-- ==============================
+         OPEN GRAPH SOCIAL SEO
+    =============================== -->
+
+
+    <!-- ==============================
+         TWITTER SEO
+    =============================== -->
+
+
+    <!-- ==============================
+         GOOGLE FONTS
+    =============================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- ==============================
+         MAIN STYLESHEET
+    =============================== -->
+
+    <link
+        rel="stylesheet"
+        href="assets/styles.css"
+    >
+
+
+    <!-- ==============================
+         ANIMATION STYLES
+    =============================== -->
+
+    <style>
+
+        /* Smooth Scrolling */
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        /* Page Load Animation */
+
+        body {
+            animation: pageFade 0.8s ease both;
+        }
+
+        @keyframes pageFade {
+
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+
+        }
+
+
+        /* Hero Animation */
+
+        .hero-grid > div:first-child {
+            animation: heroLeft 0.9s ease both;
+        }
+
+        .visual {
+            animation: heroRight 1s ease both;
+        }
+
+        @keyframes heroLeft {
+
+            from {
+                opacity: 0;
+                transform: translateX(-35px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+
+        }
+
+        @keyframes heroRight {
+
+            from {
+                opacity: 0;
+                transform: translateX(35px) scale(0.97);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0) scale(1);
+            }
+
+        }
+
+
+        /* Scroll Reveal */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(35px);
+            transition:
+                opacity 0.7s ease,
+                transform 0.7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+
+        /* Animated Service Cards */
+
+        .card {
+            transition:
+                transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-9px);
+            box-shadow: 0 18px 45px rgba(35, 40, 90, 0.10);
+        }
+
+
+        /* Icon Animation */
+
+        .iconbox {
+            transition:
+                transform 0.35s ease,
+                background 0.35s ease;
+        }
+
+        .card:hover .iconbox {
+            transform: rotate(-6deg) scale(1.08);
+        }
+
+
+        /* Button Animation */
+
+        .btn {
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(70, 65, 160, 0.18);
+        }
+
+
+        /* Floating Visual */
+
+        .visual {
+            animation:
+                heroRight 1s ease both,
+                floating 5s ease-in-out 1s infinite;
+        }
+
+        @keyframes floating {
+
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-9px);
+            }
+
+        }
+
+
+        /* Statistics Animation */
+
+        .stat {
+            transition: transform 0.3s ease;
+        }
+
+        .stat:hover {
+            transform: translateY(-6px);
+        }
+
+
+        /* CTA Animation */
+
+        .cta-panel {
+            transition: box-shadow 0.4s ease;
+        }
+
+        .cta-panel:hover {
+            box-shadow: 0 18px 50px rgba(35, 40, 90, 0.12);
+        }
+
+
+        /* Accessibility */
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid #6048e8;
+            outline-offset: 4px;
+        }
+
+
+        /* Reduced Motion Support */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+
+        }
+
+    </style>
+
+
+    <!-- ==============================
+         STRUCTURED DATA: ORGANIZATION
+    =============================== -->
+
+    
+
+
+    <!-- ==============================
+         STRUCTURED DATA: WEBSITE
+    =============================== -->
+
+    <script type="application/ld+json">
+
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "JHV Technologies",
+        "url": "https://www.jhvtechnologies.com/",
+        "description": "AI data annotation and technology services by JHV Technologies."
+    }
+
+    </script>
+
+<meta name="description" content="Data annotation services for AI training data: image, video, LiDAR, audio and text, plus web, app and SEO work from JHV Technologies.">
+<link rel="canonical" href="https://www.jhvtechnologies.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JHV Technologies">
+<meta property="og:title" content="Data Annotation Services | JHV Technologies">
+<meta property="og:description" content="Data annotation services for AI training data: image, video, LiDAR, audio and text, plus web, app and SEO work from JHV Technologies.">
+<meta property="og:url" content="https://www.jhvtechnologies.com/">
+<meta property="og:image" content="https://www.jhvtechnologies.com/assets/social-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="JHV Technologies data annotation services">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Data Annotation Services | JHV Technologies">
+<meta name="twitter:description" content="Data annotation services for AI training data: image, video, LiDAR, audio and text, plus web, app and SEO work from JHV Technologies.">
+<meta name="twitter:image" content="https://www.jhvtechnologies.com/assets/social-share.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.jhvtechnologies.com/#organization",
+   "name": "JHV Technologies",
+   "url": "https://www.jhvtechnologies.com/",
+   "email": "info@jhvtechnologies.com"
+  },
+  {
+   "@type": "Service",
+   "name": "Data annotation services",
+   "serviceType": "Data annotation services",
+   "provider": {
+    "@id": "https://www.jhvtechnologies.com/#organization"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "Website development",
+   "serviceType": "Website development",
+   "provider": {
+    "@id": "https://www.jhvtechnologies.com/#organization"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "App development",
+   "serviceType": "App development",
+   "provider": {
+    "@id": "https://www.jhvtechnologies.com/#organization"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "SEO optimization",
+   "serviceType": "SEO optimization",
+   "provider": {
+    "@id": "https://www.jhvtechnologies.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.jhvtechnologies.com/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="assets/theme.js"></script>
+<script src="assets/chatbot.js"></script>
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://www.jhvtechnologies.com/#business", "name": "JHV Technologies", "url": "https://www.jhvtechnologies.com/", "email": "info@jhvtechnologies.com", "telephone": ["+919580855012", "+919196020567"], "image": "https://www.jhvtechnologies.com/assets/social-share.png", "hasMap": "https://share.google/llCIulHBxOeP2yr7k", "sameAs": ["https://www.linkedin.com/company/jhv-technologies-llp/posts/", "https://www.instagram.com/jhvtechnologies?avpt=MXd1YXU5NG45N2d4Mg=="]}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+
+<body>
+
+    <!-- ==============================
+         SKIP NAVIGATION
+    =============================== -->
+
+    <a class="skip" href="#main">
+        Skip to content
+    </a>
+
+
+    <!-- ==============================
+         HEADER & NAVIGATION
+    =============================== -->
+
+    <header>
+
+        <div class="wrap nav">
+
+            <a
+                class="logo"
+                href="index.html"
+                aria-label="JHV Technologies home"
+            >
+
+                <span
+                    class="logo-mark"
+                    aria-hidden="true"
+                ></span>
+
+                JHV Technologies
+
+            </a>
+
+
+            <button
+                class="menu-toggle"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+                aria-controls="main-navigation"
+            >
+                Menu
+            </button>
+
+
+            <nav
+                class="navlinks"
+                id="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a
+                    href="index.html"
+                    aria-current="page"
+                >
+                    Home
+                </a>
+
+                <a href="services.html">
+                    Services
+                </a>
+
+                <a href="process.html">
+                    Process
+                </a>
+
+                <a href="quality.html">
+                    Quality
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a
+                    class="btn small"
+                    href="contact.html"
+                >
+                    Request a quote
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==============================
+         MAIN CONTENT
+    =============================== -->
+
+    <main id="main">
+
+
+        <!-- ==============================
+             HERO SECTION
+        =============================== -->
+
+        <section class="hero">
+
+            <div class="wrap hero-grid">
+
+
+                <!-- Hero Content -->
+
+                <div class="reveal">
+
+                    <span class="eyebrow">
+                        AI Data Annotation & Technology Partner
+                    </span>
+
+
+                    <h1>
+                        Training Data Your AI Models
+                        <span>Can Trust.</span>
+                    </h1>
+
+
+                    <p class="lead">
+
+                        JHV Technologies helps AI and machine learning
+                        teams transform raw data into structured
+                        training datasets through image annotation,
+                        video labeling, LiDAR annotation, audio
+                        transcription and text annotation.
+
+                    </p>
+
+
+                    <!-- Hero Buttons -->
+
+                    <div class="actions">
+
+                        <a
+                            class="btn"
+                            href="contact.html#pilot"
+                        >
+                            Discuss Your Project
+                        </a>
+
+                        <a
+                            class="btn secondary"
+                            href="services.html"
+                        >
+                            Explore Our Services
+                        </a>
+
+                    </div>
+
+
+                    <p class="trustline">
+
+                        AI Data Annotation · Web Development ·
+                        Apps · SEO · AI Solutions
+
+                    </p>
+
+                </div>
+
+
+                <!-- Hero Illustration -->
+
+                <div class="visual">
+
+                    <div class="visual-top">
+
+                        <strong>
+                            ANNOTATION WORKSPACE
+                        </strong>
+
+                        <span>
+                            ● Live labeling demo
+                        </span>
+
+                    </div>
+
+
+                    <!-- Animated Annotation SVG -->
+
+                    <svg
+                        class="scene"
+                        viewBox="0 0 560 360"
+                        role="img"
+                        aria-label="Illustrative AI image annotation scene showing cars, a truck and pedestrian with object detection bounding boxes"
+                    >
+
+                        <rect
+                            width="560"
+                            height="360"
+                            fill="#dce5f8"
+                        />
+
+
+                        <!-- Buildings -->
+
+                        <g fill="#b9c5df">
+
+                            <rect x="0" y="70" width="110" height="170"/>
+
+                            <rect x="120" y="110" width="90" height="130"/>
+
+                            <rect x="440" y="50" width="120" height="190"/>
+
+                            <rect x="330" y="120" width="95" height="120"/>
+
+                        </g>
+
+
+                        <!-- Road -->
+
+                        <rect
+                            y="240"
+                            width="560"
+                            height="120"
+                            fill="#4a4f6e"
+                        />
+
+
+                        <g
+                            stroke="#fff"
+                            stroke-width="4"
+                            stroke-dasharray="26 22"
+                        >
+
+                            <line
+                                x1="0"
+                                y1="310"
+                                x2="560"
+                                y2="310"
+                            />
+
+                        </g>
+
+
+                        <!-- Vehicles -->
+
+                        <g>
+
+                            <!-- Car -->
+
+                            <rect
+                                x="40"
+                                y="252"
+                                width="150"
+                                height="52"
+                                rx="14"
+                                fill="#e2456a"
+                            />
+
+                            <rect
+                                x="70"
+                                y="232"
+                                width="86"
+                                height="34"
+                                rx="10"
+                                fill="#c23558"
+                            />
+
+                            <circle cx="76" cy="306" r="14" fill="#15173d"/>
+
+                            <circle cx="156" cy="306" r="14" fill="#15173d"/>
+
+
+                            <!-- Truck -->
+
+                            <rect
+                                x="330"
+                                y="290"
+                                width="170"
+                                height="58"
+                                rx="16"
+                                fill="#f0a020"
+                            />
+
+                            <rect
+                                x="362"
+                                y="268"
+                                width="96"
+                                height="36"
+                                rx="10"
+                                fill="#d48a12"
+                            />
+
+                            <circle cx="370" cy="350" r="15" fill="#15173d"/>
+
+                            <circle cx="462" cy="350" r="15" fill="#15173d"/>
+
+
+                            <!-- Pedestrian -->
+
+                            <g class="ped">
+
+                                <circle
+                                    cx="264"
+                                    cy="226"
+                                    r="11"
+                                    fill="#f2c9a5"
+                                />
+
+                                <rect
+                                    x="254"
+                                    y="238"
+                                    width="20"
+                                    height="44"
+                                    rx="8"
+                                    fill="#6048e8"
+                                />
+
+                            </g>
+
+                        </g>
+
+
+                        <!-- Scanner Animation -->
+
+                        <rect
+                            class="scan"
+                            x="0"
+                            y="0"
+                            width="22"
+                            height="360"
+                            fill="#13a6ba"
+                            opacity=".28"
+                        />
+
+
+                        <!-- Detection Boxes -->
+
+                        <rect
+                            class="bx d1"
+                            x="36"
+                            y="228"
+                            width="158"
+                            height="82"
+                            stroke="#df5274"
+                        />
+
+                        <rect
+                            class="bx d2"
+                            x="326"
+                            y="264"
+                            width="178"
+                            height="90"
+                            stroke="#e9a12b"
+                        />
+
+                        <rect
+                            class="bx d3"
+                            x="248"
+                            y="213"
+                            width="36"
+                            height="99"
+                            stroke="#6048e8"
+                        />
+
+
+                        <!-- Annotation Labels -->
+
+                        <g
+                            font-family="Arial"
+                            font-size="12"
+                            font-weight="bold"
+                        >
+
+                            <g class="lb d1">
+
+                                <rect
+                                    x="36"
+                                    y="207"
+                                    width="74"
+                                    height="18"
+                                    rx="4"
+                                    fill="#df5274"
+                                />
+
+                                <text
+                                    x="43"
+                                    y="220"
+                                    fill="white"
+                                >
+                                    CAR 0.98
+                                </text>
+
+                            </g>
+
+
+                            <g class="lb d2">
+
+                                <rect
+                                    x="326"
+                                    y="243"
+                                    width="82"
+                                    height="18"
+                                    rx="4"
+                                    fill="#e9a12b"
+                                />
+
+                                <text
+                                    x="333"
+                                    y="256"
+                                    fill="#15173d"
+                                >
+                                    TRUCK 0.96
+                                </text>
+
+                            </g>
+
+
+                            <g class="lb d3">
+
+                                <rect
+                                    x="248"
+                                    y="192"
+                                    width="112"
+                                    height="18"
+                                    rx="4"
+                                    fill="#6048e8"
+                                />
+
+                                <text
+                                    x="255"
+                                    y="205"
+                                    fill="white"
+                                >
+                                    PEDESTRIAN 0.99
+                                </text>
+
+                            </g>
+
+                        </g>
+
+
+                        <!-- Scanner Indicators -->
+
+                        <g class="dots" fill="#13a6ba">
+
+                            <circle cx="520" cy="24" r="5"/>
+
+                            <circle cx="504" cy="24" r="5"/>
+
+                            <circle cx="488" cy="24" r="5"/>
+
+                        </g>
+
+                    </svg>
+
+
+                    <div class="visual-caption">
+
+                        <span>
+                            <b>Structured labels</b>
+                            for real-world data
+                        </span>
+
+                        <span>
+                            Illustrative preview
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             COMPANY STATISTICS
+        =============================== -->
+
+        <section class="stats">
+
+            <div class="wrap">
+
+                <div class="stats-grid">
+
+                    <div class="stat">
+
+                        <b data-count="5">5</b>
+
+                        <span>
+                            Data modalities supported
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <b data-count="100" data-suffix="%">100%</b>
+
+                        <span>
+                            Human-reviewed workflow
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <b data-count="4">4</b>
+
+                        <span>
+                            Stage delivery process
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <b data-count="24" data-suffix="h">24h</b>
+
+                        <span>
+                            Target enquiry response
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             SERVICE MARQUEE
+        =============================== -->
+
+        <div
+            class="marquee"
+            aria-hidden="true"
+        >
+
+            <div>
+
+                <span>Image Annotation</span>
+
+                <span>Video Annotation</span>
+
+                <span>LiDAR Annotation</span>
+
+                <span>SEO Optimization</span>
+
+                <span>Object Tracking</span>
+
+                <span>3D Cuboids</span>
+
+                <span>Point Clouds</span>
+
+                <span>Audio Transcription</span>
+
+                <span>Text Annotation</span>
+
+                <span>Website Development</span>
+
+                <span>App Development</span>
+
+                <span>AI Automation</span>
+
+                <span>Image Annotation</span>
+
+                <span>Video Annotation</span>
+
+                <span>LiDAR Annotation</span>
+
+                <span>SEO Optimization</span>
+
+                <span>Object Tracking</span>
+
+                <span>3D Cuboids</span>
+
+                <span>Point Clouds</span>
+
+                <span>Audio Transcription</span>
+
+                <span>Text Annotation</span>
+
+                <span>Website Development</span>
+
+                <span>App Development</span>
+
+                <span>AI Automation</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==============================
+             AI DATA ANNOTATION SERVICES
+        =============================== -->
+
+        <section>
+
+            <div class="wrap">
+
+                <div class="section-head reveal">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            AI Data Annotation Services
+                        </span>
+
+                        <h2>
+                            Professional Data Annotation
+                            Across Your AI Data Stack.
+                        </h2>
+
+                    </div>
+
+
+                    <p class="lead">
+
+                        Annotation services for computer vision,
+                        speech recognition, natural language
+                        processing and multimodal AI workflows.
+
+                    </p>
+
+                </div>
+
+
+                <div class="cards">
+
+
+                    <!-- Image Annotation -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">01</div>
+
+                        <h3>
+                            Image Annotation Services
+                        </h3>
+
+                        <p>
+
+                            Bounding boxes, polygon annotation,
+                            semantic segmentation, keypoints,
+                            image classification and attribute tagging.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#image"
+                        >
+                            Explore Image Annotation →
+                        </a>
+
+                    </article>
+
+
+                    <!-- Video Annotation -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">02</div>
+
+                        <h3>
+                            Video Annotation Services
+                        </h3>
+
+                        <p>
+
+                            Frame-level labeling, object tracking,
+                            action recognition, event tagging
+                            and keyframe review.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#video"
+                        >
+                            Explore Video Annotation →
+                        </a>
+
+                    </article>
+
+
+                    <!-- LiDAR Annotation -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">03</div>
+
+                        <h3>
+                            LiDAR and 3D Annotation
+                        </h3>
+
+                        <p>
+
+                            3D cuboids, point-cloud segmentation,
+                            sensor fusion and sequence-based
+                            labeling for 3D perception.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#lidar"
+                        >
+                            Explore 3D Annotation →
+                        </a>
+
+                    </article>
+
+
+                    <!-- Audio Annotation -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">04</div>
+
+                        <h3>
+                            Audio Annotation Services
+                        </h3>
+
+                        <p>
+
+                            Audio transcription, speaker
+                            diarization, timestamps, sound-event
+                            labeling and language review.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#audio"
+                        >
+                            Explore Audio Annotation →
+                        </a>
+
+                    </article>
+
+
+                    <!-- Text Annotation -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">05</div>
+
+                        <h3>
+                            Text Annotation Services
+                        </h3>
+
+                        <p>
+
+                            Named entity recognition,
+                            sentiment analysis, intent detection,
+                            document classification and
+                            preference evaluation.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#text"
+                        >
+                            Explore Text Annotation →
+                        </a>
+
+                    </article>
+
+
+                    <!-- Custom AI Tasks -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">06</div>
+
+                        <h3>
+                            Custom AI Data Annotation
+                        </h3>
+
+                        <p>
+
+                            Custom labeling workflows
+                            designed around your taxonomy,
+                            annotation guidelines, data schema
+                            and machine learning requirements.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="contact.html"
+                        >
+                            Discuss a Custom Project →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             DIGITAL TECHNOLOGY SERVICES
+        =============================== -->
+
+        <section>
+
+            <div class="wrap">
+
+                <div class="section-head reveal">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            Digital Technology Services
+                        </span>
+
+                        <h2>
+                            Beyond Data: Build and Grow Your Business.
+                        </h2>
+
+                    </div>
+
+
+                    <p class="lead">
+
+                        Technology solutions including website
+                        development, mobile apps, search engine
+                        optimization, UI/UX design and AI automation.
+
+                    </p>
+
+                </div>
+
+
+                <div class="cards">
+
+
+                    <!-- Website Development -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">07</div>
+
+                        <h3>
+                            Website Development
+                        </h3>
+
+                        <p>
+
+                            Responsive business websites,
+                            modern web applications and
+                            SEO-friendly digital platforms.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#web"
+                        >
+                            Explore Web Development →
+                        </a>
+
+                    </article>
+
+
+                    <!-- App Development -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">08</div>
+
+                        <h3>
+                            App Development
+                        </h3>
+
+                        <p>
+
+                            Custom Android, iOS and
+                            cross-platform application
+                            development for businesses.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#app"
+                        >
+                            Explore App Development →
+                        </a>
+
+                    </article>
+
+
+                    <!-- SEO -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">09</div>
+
+                        <h3>
+                            SEO Optimization
+                        </h3>
+
+                        <p>
+
+                            Technical SEO, on-page SEO,
+                            content optimization and
+                            organic search visibility improvements.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#seo"
+                        >
+                            Explore SEO Services →
+                        </a>
+
+                    </article>
+
+
+                    <!-- UI UX -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">10</div>
+
+                        <h3>
+                            UI/UX Design
+                        </h3>
+
+                        <p>
+
+                            Modern user interfaces,
+                            user experience design,
+                            wireframes and responsive layouts.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#uiux"
+                        >
+                            Explore UI/UX Design →
+                        </a>
+
+                    </article>
+
+
+                    <!-- AI Automation -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">11</div>
+
+                        <h3>
+                            AI and Automation Solutions
+                        </h3>
+
+                        <p>
+
+                            AI-powered features, intelligent
+                            chatbots and workflow automation
+                            for business operations.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#ai"
+                        >
+                            Explore AI Solutions →
+                        </a>
+
+                    </article>
+
+
+                    <!-- Data Engineering -->
+
+                    <article class="card reveal">
+
+                        <div class="iconbox">12</div>
+
+                        <h3>
+                            Data Engineering
+                        </h3>
+
+                        <p>
+
+                            Data pipelines, storage systems
+                            and tooling to support structured
+                            and usable datasets.
+
+                        </p>
+
+                        <a
+                            class="textlink"
+                            href="services.html#data"
+                        >
+                            Explore Data Engineering →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             WORK PROCESS
+        =============================== -->
+
+        <section class="band">
+
+            <div class="wrap band-grid">
+
+
+                <!-- Process Introduction -->
+
+                <div class="reveal">
+
+                    <span class="eyebrow">
+                        Our Working Process
+                    </span>
+
+                    <h2>
+                        Clear Guidelines.
+                        Human Review.
+                        Useful Data.
+                    </h2>
+
+                    <p class="lead">
+
+                        We align on annotation definitions
+                        and edge cases before scaling.
+                        Review checkpoints help maintain
+                        consistency with the agreed project requirements.
+
+                    </p>
+
+
+                    <a
+                        class="btn"
+                        href="process.html"
+                    >
+                        Explore Our Process
+                    </a>
+
+                </div>
+
+
+                <!-- Process Steps -->
+
+                <div class="checks reveal">
+
+
+                    <div class="check">
+
+                        <div>
+
+                            <b>
+                                Project Scoping
+                            </b>
+
+                            <br>
+
+                            <span>
+                                Taxonomy, volume and delivery requirements
+                            </span>
+
+                        </div>
+
+                        <b>01</b>
+
+                    </div>
+
+
+                    <div class="check">
+
+                        <div>
+
+                            <b>
+                                Annotation Guidelines
+                            </b>
+
+                            <br>
+
+                            <span>
+                                Examples and edge-case instructions
+                            </span>
+
+                        </div>
+
+                        <b>02</b>
+
+                    </div>
+
+
+                    <div class="check">
+
+                        <div>
+
+                            <b>
+                                Quality Review
+                            </b>
+
+                            <br>
+
+                            <span>
+                                Sampling, peer checks and feedback
+                            </span>
+
+                        </div>
+
+                        <b>03</b>
+
+                    </div>
+
+
+                    <div class="check">
+
+                        <div>
+
+                            <b>
+                                Structured Delivery
+                            </b>
+
+                            <br>
+
+                            <span>
+                                Agreed export format and handover
+                            </span>
+
+                        </div>
+
+                        <b>04</b>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             ABOUT COMPANY
+        =============================== -->
+
+        <section>
+
+            <div class="wrap split">
+
+
+                <div class="reveal">
+
+                    <span class="eyebrow">
+                        About JHV Technologies
+                    </span>
+
+                    <h2>
+                        A Technology Partner for
+                        Data and Digital Innovation.
+                    </h2>
+
+                    <p class="lead">
+
+                        JHV Technologies works across
+                        AI data annotation and digital
+                        technology services to help
+                        organizations develop and improve
+                        their digital products.
+
+                    </p>
+
+                    <p>
+
+                        Our approach focuses on understanding
+                        project requirements, defining
+                        practical workflows and delivering
+                        solutions aligned with business goals.
+
+                    </p>
+
+
+                    <a
+                        class="textlink"
+                        href="about.html"
+                    >
+                        Learn More About JHV Technologies →
+                    </a>
+
+                </div>
+
+
+                <div class="card reveal">
+
+                    <span class="eyebrow">
+                        Our Core Focus
+                    </span>
+
+                    <h3 style="margin-top:15px">
+                        Technology with a Clear Purpose.
+                    </h3>
+
+                    <ul class="list">
+
+                        <li>
+                            Structured AI training data
+                        </li>
+
+                        <li>
+                            Clear annotation guidelines
+                        </li>
+
+                        <li>
+                            Quality-focused workflows
+                        </li>
+
+                        <li>
+                            Responsive website development
+                        </li>
+
+                        <li>
+                            Modern application development
+                        </li>
+
+                        <li>
+                            Practical AI and automation solutions
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             CALL TO ACTION
+        =============================== -->
+
+        <section>
+
+            <div class="wrap">
+
+                <div class="cta-panel reveal">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            Start Your Project
+                        </span>
+
+                        <h2>
+                            Let's Scope Your Next
+                            AI Annotation Project.
+                        </h2>
+
+                        <p class="lead">
+
+                            Share your data type,
+                            labeling requirements and
+                            expected dataset volume.
+                            Let's discuss a practical workflow.
+
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        class="btn"
+                        href="contact.html#pilot"
+                    >
+                        Request a Consultation
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    <section id="faq"><div class="wrap"><h2>Frequently asked questions</h2><div class="faq"><details><summary>Which data types do you annotate?</summary><p>Image, video, LiDAR and 3D, audio and text data.</p></details><details><summary>How does a project start?</summary><p>We scope the data and labels, define guidelines, run a pilot, then scale and deliver.</p></details><details><summary>How is quality checked?</summary><p>The review plan is agreed per project and can include calibration, peer review, sampling and correction tracking.</p></details><details><summary>What should I send for a quote?</summary><p>Your data type, approximate volume, label classes, timeline and preferred output format.</p></details></div></div></section>
+</main>
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer>
+
+        <div class="wrap">
+
+            <div class="footer-grid">
+
+
+                <!-- Company Details -->
+
+                <div>
+
+                    <a
+                        class="logo"
+                        href="index.html"
+                        aria-label="JHV Technologies home"
+                    >
+
+                        <span
+                            class="logo-mark"
+                            aria-hidden="true"
+                        ></span>
+
+                        JHV Technologies
+
+                    </a>
+
+                    <p style="margin-top:16px">
+
+                        AI data annotation, web and app development,
+                        SEO and automation services to help teams
+                        build, launch and grow.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Explore Links -->
+
+                <div>
+
+                    <strong>
+                        Explore
+                    </strong>
+
+                    <div
+                        class="footer-links"
+                        style="margin-top:12px"
+                    >
+
+                        <a href="services.html">
+                            Annotation Services
+                        </a>
+
+                        <a href="services.html#web">
+                            Website Development
+                        </a>
+
+                        <a href="services.html#app">
+                            App Development
+                        </a>
+
+                        <a href="services.html#seo">
+                            SEO Optimization
+                        </a>
+
+                        <a href="process.html">
+                            Our Process
+                        </a>
+
+                        <a href="quality.html">
+                            Quality Assurance
+                        </a>
+
+                        <a href="about.html">
+                            About JHV
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Links -->
+
+                <div>
+
+                    <strong>
+                        Start a Project
+                    </strong>
+
+                    <div
+                        class="footer-links"
+                        style="margin-top:12px"
+                    >
+
+                        <a href="contact.html">
+                            Request a Quote
+                        </a>
+
+                        <a href="contact.html#pilot">
+                            Discuss a Pilot
+                        </a>
+
+                        <a class="contact-line" href="tel:+919580855012"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+91 9580855012</span></a><a class="contact-line" href="tel:+919196020567"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+91 9196020567</span></a><a class="contact-line" href="mailto:info@jhvtechnologies.com?subject=Project%20Inquiry&amp;body=Hello%20JHV%20Team%2C"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>info@jhvtechnologies.com</span></a><div class="social"><a class="s-instagram" href="https://www.instagram.com/jhvtechnologies?avpt=MXd1YXU5NG45N2d4Mg==" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="s-whatsapp" href="https://wa.me/919580855012" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="s-google" href="https://share.google/llCIulHBxOeP2yr7k" target="_blank" rel="noopener" aria-label="Google reviews and location" title="Google reviews and location"><i class="fa-brands fa-google" aria-hidden="true"></i></a></div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+
+            <div class="copyright">
+
+                <span>
+
+                    ©
+
+                    <span data-year>2026</span>
+
+                    JHV Technologies.
+                    All rights reserved.
+
+                </span>
+
+
+                <span>
+                    Annotation · Web · Apps · SEO · AI
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==============================
+         EXISTING JAVASCRIPT
+    =============================== -->
+
+    <script
+        src="assets/script.js"
+        defer
+    ></script>
+
+
+    <!-- ==============================
+         SCROLL REVEAL ANIMATION
+    =============================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const elements = document.querySelectorAll(".reveal");
+
+            const reducedMotion = window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches;
+
+
+            // Show everything if animation is disabled
+
+            if (reducedMotion || !("IntersectionObserver" in window)) {
+
+                elements.forEach(function (element) {
+                    element.classList.add("visible");
+                });
+
+                return;
+
+            }
+
+
+            // Observe elements during scrolling
+
+            const observer = new IntersectionObserver(
+
+                function (entries, observer) {
+
+                    entries.forEach(function (entry) {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add("visible");
+
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+
+                {
+                    threshold: 0.12,
+                    rootMargin: "0px 0px -40px 0px"
+                }
+
+            );
+
+
+            elements.forEach(function (element) {
+
+                observer.observe(element);
+
+            });
+
+        });
+
+    </script>
+
+
+<script src="assets/background.js" defer></script>
+<script src="assets/contact.js" defer></script>
+<script src="assets/chatbot.js" defer></script>
+</body>
+
+</html>
